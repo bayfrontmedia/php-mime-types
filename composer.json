@@ -1,6 +1,6 @@
 {
   "name": "bayfrontmedia/php-mime-types",
-  "description": "Simple class used to detect the appropriate MIME type of a file based on it's extension.",
+  "description": "Simple class used to detect the appropriate MIME type of a file based on its extension.",
   "homepage": "https://github.com/bayfrontmedia/php-mime-types",
   "license" : "MIT",
   "type": "library",
@@ -32,5 +32,18 @@
     "psr-4": {
       "Bayfront\\MimeTypes\\": "src/"
     }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Bayfront\\MimeTypes\\Tests\\": "tests/"
+    }
+  },
+  "require-dev": {
+    "phpstan/phpstan": "^2.0",
+    "phpunit/phpunit": "^9.6"
+  },
+  "scripts": {
+    "analyse": "phpstan analyse",
+    "test": "phpunit"
   }
 }
